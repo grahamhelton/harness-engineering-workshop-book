@@ -1,5 +1,7 @@
 # Introduction
 
+**Authors:** [Graham Helton](https://grahamhelton.com/) and [Ryan Basden](https://ryanbasden.com/)
+
 Model capability is not research capability. A capable model can still produce weak vulnerability research when it lacks target context, deterministic tools, authorization boundaries, durable state, and a validation method.
 
 In this workshop, you will compare a generic agent response with an investigation performed through a target-specific harness. You will preserve a baseline, select and scope an authorized open-source target, build reusable research context and procedures, and test one specific security hypothesis when the target can run safely.

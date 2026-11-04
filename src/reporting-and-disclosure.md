@@ -1,5 +1,7 @@
 # Reporting and Disclosure
 
+**Author:** [Ryan Basden](https://ryanbasden.com/)
+
 ## Research decision and learning outcome
 
 - Decide whether the evidence supports a private report, requires more work or refutes the claim.

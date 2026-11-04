@@ -1,5 +1,7 @@
 # External Integrations
 
+**Author:** [Ryan Basden](https://ryanbasden.com/)
+
 An external integration gives an agent access to information or actions outside
 its local workspace. Use one when the research question needs something the
 agent cannot establish from the supplied local files.

@@ -1,5 +1,7 @@
 # Deterministic Tools
 
+**Author:** [Ryan Basden](https://ryanbasden.com/)
+
 ## Research task and learning outcome
 
 - Maintain a source inventory and decide which changes need fresh review.

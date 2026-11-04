@@ -1,5 +1,7 @@
 # Context Management
 
+**Author:** [Graham Helton](https://grahamhelton.com/)
+
 Context management is deciding what information an agent receives for its current task. That information can include instructions, the conversation, files, and tool results. The agent does not need every available file or tool result for every task.
 ## The problem
 

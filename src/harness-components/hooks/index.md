@@ -1,5 +1,7 @@
 # Hooks
 
+**Author:** [Graham Helton](https://grahamhelton.com/)
+
 In July 2026, OpenAI was running an evaluation on new models. The agents exploited shared infrastructure, obtained external access, and eventually attacked (and compromised) Hugging Face. There were a **number** of embarrassing security failures; however, the incident highlights the need to have some level of visibility into what actions are being performed by agents.
 
 Relying on the model to follow instructions is not sufficient since the model is non-deterministic. One such way to observe an agent's activity is by "hooking" into the agent during its lifecycle.

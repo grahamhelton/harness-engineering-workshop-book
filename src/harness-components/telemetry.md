@@ -1,5 +1,7 @@
 # Telemetry
 
+**Author:** [Graham Helton](https://grahamhelton.com/)
+
 Telemetry is information that the harness captures about agent and system activity. It might include submitted prompts, tool invocations, completion events, agent responses, timestamps, durations, and session identifiers. Telemetry should not be an agent's account of its own work; instead, telemetry should be deterministically recorded by the harness at the point where an event occurs.
 
 Because telemetry sits outside the agent, it should be able to preserve activity after a conversation is compacted or deleted. This makes telemetry useful for reconstructing sessions, investigating failures, and understanding how the harness behaved.

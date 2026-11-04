@@ -1,5 +1,7 @@
 # Problems in Agent-Assisted Vulnerability Research
 
+**Author:** [Ryan Basden](https://ryanbasden.com/)
+
 You did not train the models you use for research. You inherit their behavior, including how they interpret a security question and what they consider a complete answer. The agent's tools and initial instructions also shape that first result.
 
 ## Claims exceed the evidence

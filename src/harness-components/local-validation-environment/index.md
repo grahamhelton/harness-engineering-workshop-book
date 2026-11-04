@@ -1,5 +1,7 @@
 # Local Validation Environment
 
+**Author:** [Ryan Basden](https://ryanbasden.com/)
+
 A local validation environment gives your agent a known way to run the target
 application and use the tools it needs. The harness supplies operating standards
 and checks that let you inspect whether the agent followed them.

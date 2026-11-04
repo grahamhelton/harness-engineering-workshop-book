@@ -1,5 +1,7 @@
 # Memory
 
+**Author:** [Graham Helton](https://grahamhelton.com/)
+
 Good vulnerability research can be time-consuming and requires many iterations over notes, assumptions, logs, and source code to produce useful results. Memory preserves specific, high-value information, so a later researcher or agent can use it. Within a harness, memory is how we carry information about observations and outcomes into the next agent session.
 
 Research state is one kind of memory: it preserves the current position of an investigation, with links to the observations behind it. Memory can also preserve useful target facts or procedures that are not part of a particular hypothesis. Saving either kind of information does not put it in a new agent's context; the agent still needs to find and inspect what is relevant.

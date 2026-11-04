@@ -1,5 +1,7 @@
 # Skills
 
+**Author:** [Graham Helton](https://grahamhelton.com/)
+
 A skill is a reusable set of instructions that give an agent additional guidance for a particular kind of work. Generally, skills are useful when there is a particular way you want to accomplish a task. They give agents a method for a recurring task instead of requiring the model to reconstruct that method during every session. If you find yourself in a situation where you're instructing a model how to do a specific task repeatedly, that may be an indication you should write a skill for the process.
 
 Skills improve procedural consistency, but do *not* provide determinism. The model still interprets the procedures, chooses which actions to follow (or not), and evaluates observations.

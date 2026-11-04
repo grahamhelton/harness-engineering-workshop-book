@@ -1,5 +1,7 @@
 # Harness Components
 
+**Author:** [Graham Helton](https://grahamhelton.com/)
+
 A harness combines the context, tools, controls, state, and workflow around an agent. Add a component only when it solves an observed research problem.
 
 The component lessons cover:

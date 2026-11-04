@@ -2,6 +2,8 @@
 
 # Oracles
 
+**Author:** [Graham Helton](https://grahamhelton.com/)
+
 Traditionally in vulnerability research or exploit development fields, an **oracle** is anything that reveals information about something you don't have access to. Oftentimes, a model does not have domain-specific knowledge to accurately answer research questions we have when conducting vulnerability research. To get better results out of our vulnerability research, we need to expose an interface, an oracle, to our harness that has data the model requires to answer our research questions. An oracle doesn't make security decisions on its own. Instead, it provides data that humans or agents can use to make more informed decisions.
 
 
