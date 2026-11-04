@@ -19,3 +19,9 @@ mdbook serve --open --port 13174
 ```
 
 For agents or headless environments, use `mdbook serve` without `--open` and inspect `src/SUMMARY.md` for chapter order. The generated `book/` directory is not source; edit the Markdown under `src/`.
+
+## Publish
+
+This repository's `main` branch deploys to [GitHub Pages](https://grahamhelton.github.io/harness-engineering-workshop-book/) through `.github/workflows/pages.yml`. The workflow builds with mdBook 0.5.4 and sets the project URL for the generated 404 page.
+
+Edit the original `src/` and `book.toml` in the workshop repository. When the material is ready for public release, run `sh admin/export-public-book.sh` there, build from `public-book/` with `mdbook build`, then commit and push **from `public-book/`**. The export replaces the standalone source with the current working-tree versions of tracked files; review uncommitted edits before publishing. It preserves the separate Git history and copies the Pages workflow from `admin/public-book-pages.yml`. Do not push the workshop repository or its history.

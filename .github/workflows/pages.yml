@@ -1,0 +1,45 @@
+name: Publish participant book
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out book source
+        uses: actions/checkout@v4
+      - name: Install mdBook
+        run: cargo install mdbook --version 0.5.4 --locked
+      - name: Verify pinned mdBook version
+        run: test "$(mdbook --version)" = "mdbook v0.5.4"
+      - name: Build for the project Pages URL
+        env:
+          MDBOOK_OUTPUT__HTML__SITE_URL: /harness-engineering-workshop-book/
+        run: mdbook build
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+      - name: Upload site
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: book
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy site
+        id: deployment
+        uses: actions/deploy-pages@v4
